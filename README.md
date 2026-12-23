@@ -1,6 +1,6 @@
 # Zedtreeo · Remote Staffing, Built Different
 
-> Connect with dedicated, full-time remote professionals from India — starting at $5/hour. Pre-vetted talent. Free 5-day trial. No long-term contracts.
+> Connect with dedicated, full-time remote professionals from India — starting at $6/hour. Pre-vetted talent. Free 5-day trial. No long-term contracts.
 
 ## What We Do
 
@@ -19,14 +19,14 @@ Zedtreeo helps growing businesses build dedicated remote teams of pre-vetted ful
 |---|:---:|:---:|
 | Dedicated full-time | ✅ | ⚠️ Often shared |
 | Free 5-day trial | ✅ | ❌ |
-| Transparent $5/hr starting | ✅ | ❌ Hidden markups |
+| Transparent $6/hr starting | ✅ | ❌ Hidden markups |
 | No long-term contracts | ✅ | ❌ Multi-year locks |
 | Pre-vetted talent | ✅ | ⚠️ Variable |
 | Average retention 12-24 months | ✅ | ❌ High churn |
 
 ## Recognition
 
-- 🌟 Trustpilot: 4.2/5 (50+ reviews)
+- 🌟 Trustpilot: 4.2/5 
 - 🌟 Reviews.io: 5.0/5
 - 🌟 Verified on Clutch, DesignRush, GoodFirms, Outsource Accelerator
 
